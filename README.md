@@ -31,6 +31,7 @@ Slightly less enormous wavy rainbow messages will appear when anyone follows you
 * You, the streamer only, can use !adbreak to run a 3-minute ad on your channel, and the overlay will spam up your screen with DANGER, WARNING, and caution sign graphics for the duration.  
 * !purple colors your entire monitor purple for 30 seconds, usable by anyone, global 3 minuter cooldown.
 * !flashbang turns your entire monitor white, then fades it out over 5 seconds. Accompanied by a retro explosion sound effect. 1 hour global cooldown. Available to everyone.
+* !dvdicon spawns a dvd logo style thing somewhere on your screen, which will last until it bounces anywhere between 10 and 30 times. 60 second cooldown per-user, no global cooldown.
 * If any message contains "SOCK" anywhere in it, a badly drawn sock will appear somewhere on your monitor for anywhere between 3 and 10 seconds.
 * If the path to the exe (including the name of the exe itself) contains the string "malle", all subscription, follow, and gift sub notifications will be anonymized.
 
